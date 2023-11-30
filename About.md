@@ -1,5 +1,6 @@
 
-![Asset 1](https://github.com/JonasViaene/Expert_UX/assets/114444756/65d3f22e-f5f2-41a9-b4f7-498702e58840) 👋 Hey there!
+![Asset 1](https://github.com/JonasViaene/Expert_UX/assets/114444756/65d3f22e-f5f2-41a9-b4f7-498702e58840)
+👋 Hey there!
 I'm a 22-year-old senior student diving headfirst into the world of UX with a passion project that's all about making websites kid-friendly and as fun as a carnival ride! 🎢🎉
 
 Ever noticed how sites like SHEIN can be a bit like a puzzling maze for our younger pals? They've got all the latest cool stuff, but navigating them can sometimes feel like a treasure hunt gone wild. Plus, with payment options getting easier, some kids end up with unexpected deliveries at their doorstep! 📦😅
