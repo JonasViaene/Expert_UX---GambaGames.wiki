@@ -4,14 +4,13 @@
 👋 Hey there!
 I'm a 22-year-old senior student diving headfirst into the world of UX with a passion project that's all about making the ultimate iGaming hub out there! 🎢🎉
 
-Ever noticed how sites like SHEIN can be a bit like a puzzling maze for our younger pals? They've got all the latest cool stuff, but navigating them can sometimes feel like a treasure hunt gone wild. Plus, with payment options getting easier, some kids end up with unexpected deliveries at their doorstep! 📦😅
 
-That's where my mission begins! 🚀 I've seen the struggle, and I'm determined to transform SHEIN into a digital wonderland, a place where kids can explore the newest trends worry-free, just like finding buried treasure! 🏝️🔍
+Hey everyone! 👋 I'm a 22-year-old senior student diving into the world of UX, and I've got a passion project that's all about creating the ultimate iGaming hub! 🎢🎉
 
-As a senior student diving into the magic of UX, I'm using all my skills to reshape SHEIN, creating an environment that's like a funhouse of style exploration! 🎨🤹‍♀️
+The gaming industry is evolving at warp speed, bringing a plethora of customization elements for in-game characters. However, there's a catch players often end up with items that don't quite make the cut, decreasing their overall value. 😕💔
 
-Imagine a site that's like a fun playground where kids can discover the latest trends without any worries. It's all about making technology work its magic for our little trendsetters in a safe and thrilling way! 🌟👧👦
+As a senior student diving into the magic of UX, I'm using all my skills to make a better iGaming platform, creating an environment that's like a funhouse of style exploration! 🎨🤹‍♀️
 
-So, buckle up for this rollercoaster ride as I revamp SHEIN into a safe, exciting digital space where kids can freely explore fashion trends without worries.
+Imagine a site that's like a fun and safe enviroment where gamers can discover the latest skin trends and have the possibility to own it theirselves. 
 
-Together, let's paint the internet with colors of joy and safety for our young fashion stars! 🌈✨🌍
+So, buckle up for this rollercoaster ride as I revamp dive into the iGaming world an exciting digital space where gamers can freely explore ways to level up their skin game.
