@@ -25,6 +25,7 @@ I talked to a lot more of interesting figueres in the industry to get to know al
 I delved into the iGaming community and chatted with media creators through Discord communities. From open calls to one-on-one discussions, I soaked in valuable feedback about their favorite games and desired features for my project. The clients' perspective is a game-changer!
 
 Amidst all this, I kicked off the brainstorming process, tinkering with existing games to unearth ideas for making my platform truly unique. 💡 The creative gears are turning, and the excitement is palpable!
+
 <img width="771" alt="brainbstorm" src="https://github.com/JonasViaene/Expert_UX/assets/114444756/638158fa-6ccf-4c48-8c98-6cf9163d5d0f">
 
 Stay tuned for more updates every week as I navigate the vast landscape of iGaming, armed with newfound knowledge and a burning passion to create the ultimate gaming hub. The adventure has just begun! 🚀🌈✨
