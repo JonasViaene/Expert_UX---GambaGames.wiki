@@ -36,36 +36,124 @@ accommodated section(s)
 # DESIGN
 ## OLR03-I-1
 Explores various technologies to achieve a functional and visual result
+
+accommodated section(s)
+
+* Personas
+* Colour testing
+* Inspirational images
+* Style test results
+* Pitch
+
 ## OLR03-I-2
 Explores and iterates to develop a unique visual language
+
+accommodated section(s)
+
+* Colour testing
+* Inspirational images
+* Style test results
+* Layout tests
+
 ## OLR03-I-3
 Reaches an implementable design through a creative and iterative process
 
+accommodated section(s)
+
+* Style test results
+* insirational images
+* Layout tests
+* Design file
 
 # DEVELOPMENT
 ## OLR04-I-1
 Experiments with new technologies and applications for digital interaction
 
+accommodated section(s)
+
+* Setting up the community
+* Style
+* Pitch
+* Contacting the industry
+* Learning the target audience
+
 
 # EMPATHY
 ## OLR05-I-1
 Adopts an investigative attitude during an iterative process
+
+accommodated section(s)
+
+* Learning the target audience
+* Contacting the industry
+* Personas
+* Articles about existing games
+* Setting up the community
+* Style
+* Game brainstorming
+* Prototyping
+* Lo-fi prototypes
+* Hi-fi prototypes
+
+
 ## OLR05-I-2
 Purposefully uses techniques and methods to create a user experience tailored to the user
 
+accommodated section(s)
+
+* Game brainstorming
+* Contacting the industry
+* Learning the target audience
+* Personas
+* Setting up the community
+* Game brainstorming
+* Style
+* Design principles
+* Articles about existing games
 
 # COMMUNICATION AND STORYTELLING
 ## OLR06-I-3
 Applies various techniques to communicate a project, or part of it, both internally and externally
 
+accommodated section(s)
+
+* Personas
+* Setting up the community
+* Pitch
+* Concept
+* Insights
+* Guirilla
 
 # LIFE LONG LEARNING
 ## OLR07-I-1
 Keeps up to speed with the international field (society, trends, technology) and incorporates it into a personal development plan.
+
+accommodated section(s)
+
+* Contacting the industry
+* Setting up the community
+* Articles about existing games
+* Learning the target audience
+
+
 ## OLR07-I-2
 Questions existing methods / workflows / knowledge and explores alternatives
 
+accommodated section(s)
+
+* Contacting the industry
+* Learning the target audience
+* Articles about existing games
+* Game brainstorming
 
 # SELF CRITICAL
 ## OLR10-I-1
 Has a critical and investigative attitude towards own creations
+
+accommodated section(s)
+
+* Guirilla
+* Insights
+* Lo-fi prototypes
+* Hi-fi prototypes
+* Design file
