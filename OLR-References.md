@@ -1,6 +1,13 @@
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+THIS LIST REFERS TO SECTIONS INSIDE THE UX FIGJAM FILE
+https://www.figma.com/file/rX9hRY4cPO8jUnpRsfqnDO/GambaGames?type=whiteboard&node-id=0%3A1&t=qLW4AbB2IfgD4VY3-1
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+
+
 # CONCEPTING
 ## OLR01-I-1
 Devises and substantiates a distinctive concept based on data and problem analysis from a briefing
+
 
 
 # DESIGN THINKING
